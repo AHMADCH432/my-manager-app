@@ -1,0 +1,6 @@
+{
+  "name": "MY MANAGER",
+  "description": "A production-ready personal finance management app with OCR receipt scanning, voice capture, AI-powered tagging, and advanced analytics.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
